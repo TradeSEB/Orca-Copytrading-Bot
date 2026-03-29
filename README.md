@@ -83,6 +83,7 @@ Gather output is written to `GATHER_OUTPUT_PATH` (default `.data/gather.json`).
 - Low-latency and reliability depend heavily on your RPC quality.
 - Use at your own risk. Trading and smart contract interaction can lose funds.
 
-## Disclaimer
+## 📞 Support
 
-Educational software only. No financial advice. You are solely responsible for your usage and funds.
+- telegram: https://t.me/trade_SEB
+- twitter:  https://x.com/TradeSEB_
